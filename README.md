@@ -68,19 +68,10 @@ Simon-Game/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/simon-game.git
+   git clone https://github.com/arnavmishra2005/simon-game.git
    ```
 2. Open `index.html` in your browser.
 3. Ensure the `sounds` folder is in the same directory.
-
----
-
-## 🌐 Live Demo
-
-(Deploy using GitHub Pages)
-```
-https://your-username.github.io/simon-game/
-```
 
 ---
 
