@@ -1,6 +1,8 @@
 # 🎮 Simon Memory Game
 
-An interactive **Simon Memory Game** built using **HTML, CSS, JavaScript, and jQuery**.  
+🔗 **Live Demo:** https://arnavmishra2005.github.io/Simon-Game/
+
+An interactive **Simon Memory Game** built using **HTML, CSS, JavaScript, and jQuery**, inspired by the classic electronic memory game.  
 The game challenges the player’s memory by generating an increasing sequence of colors that must be repeated correctly.
 
 ---
@@ -68,19 +70,10 @@ Simon-Game/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/arnavmishra2005/simon-game.git
+   git clone https://github.com/arnavmishra2005/Simon-Game.git
    ```
 2. Open `index.html` in your browser.
 3. Ensure the `sounds` folder is in the same directory.
-
----
-
-## 📌 Future Improvements
-
-- Mobile-friendly touch support  
-- Scoreboard / high-score tracking  
-- Difficulty levels  
-- Sound on/off toggle  
 
 ---
 
